@@ -1,0 +1,15 @@
+# Django web framework
+Django==5.1.3
+
+# Machine Learning / Music Generation
+torch==2.1.2
+transformers==4.38.2
+tokenizers<0.20
+soundfile==0.12.1
+numpy==1.26.4
+
+# Spotify API integration
+spotipy==2.23.0
+
+# Lightweight text sentiment analyzer (no downloads)
+vaderSentiment==3.3.2
